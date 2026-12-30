@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Ziv Zohar portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Ziv Zohar, an information systems student who builds AI tools. Four project case studies (Bailey, Eddie, Gig-Hunt, SafeIL) with screenshots, his role and current status. Teal and orange, English with a Hebrew switch. Also a CV companion or personal website.">
+<meta name="description" content="Ziv Zohar, information systems student. Four AI projects: what each does, what my part was, and where it stands.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/projects.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<a class="skip" href="#work" data-t="skip">Skip to the projects</a>
+
+<header class="hero band">
+  <nav aria-label="Main">
+    <a href="#bailey" data-t="baileyName">Bailey</a>
+    <a href="#eddie" data-t="eddieName">Eddie</a>
+    <a href="#gig-hunt">Gig-Hunt</a>
+    <a href="#safeil">SafeIL</a>
+    <a href="#about" data-t="navAbout">About</a>
+    <button id="lang" type="button" lang="he">עברית</button>
+  </nav>
+  <div class="heroGrid">
+    <div>
+      <h1 data-t="name">Ziv Zohar</h1>
+      <p class="lead" data-t="lead">I find a problem, direct AI to build the tool, and test it until I know where it breaks.</p>
+      <p data-t="sub">Second-year information systems student at Ono Academic College, looking for a student role in tech.</p>
+      <p class="acts"><a class="btn" href="https://www.linkedin.com/in/zivzohar" target="_blank" rel="noopener" data-t="liBtn">Connect on LinkedIn</a><a class="plain" href="mailto:zivzo1906@gmail.com" dir="ltr">zivzo1906@gmail.com</a></p>
+    </div>
+    <figure class="heroFig"><img class="heroShot" src="img/bailey.jpg" width="1770" height="1110" alt="Bailey during a lecture: topics on the right, a question answered in the middle, an exam alert on the left" data-alt="baileyAlt"><figcaption data-t="bNote">Bailey, my main project. The lecture shown is demo content, and the interface is in Hebrew.</figcaption></figure>
+  </div>
+</header>
+
+<main id="work">
+<section id="bailey" class="band">
+  <div class="top">
+    <h2 data-t="baileyName">Bailey</h2>
+    <p class="what" data-t="bWhat">A study assistant that listens to a Zoom lecture and explains it while it happens.</p>
+    <p class="status" data-t="bStatus">Working, in personal use</p>
+  </div>
+  <div class="cols">
+    <div>
+      <h3 data-t="hDoes">What it does</h3>
+      <ul>
+        <li data-t="b1">Transcribes live and lists the topics as they come up</li>
+        <li data-t="b2">Flags the moments a lecturer hints at the exam</li>
+        <li data-t="b3">Answers questions based on what was said in class</li>
+        <li data-t="b4">Files a summary per course, and recaps the last lesson before the next one</li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-t="hPart">My part</h3>
+      <p data-t="bPart">The idea came from my own weekly lectures: by the next one, I had forgotten the last. I set what Bailey should do, tested it and kept refining. Claude wrote the code, and Gemini does the listening.</p>
+    </div>
+  </div>
+  <figure class="finding">
+    <figcaption>
+      <h3 data-t="fTitle">Then I tested the AI itself</h3>
+      <p data-t="fText">I ranked what makes a summary bad: inventing facts is worst, then missing something, then length. An automatic check built on that ran over 7 real lectures. In 2 of them, most of the transcript was the same text repeated in a loop.</p>
+    </figcaption>
+    <div class="bars" role="img" aria-label="Share of repeated text per lecture: five lectures 0%, one 67%, one 81%" data-aria="barsAlt">
+      <p data-t="barsTitle">Repeated text in each lecture transcript</p>
+      <div id="bars"></div>
+    </div>
+  </figure>
+</section>
+
+<section id="eddie" class="band blue">
+  <div class="split">
+    <div>
+      <h2 data-t="eddieName">Eddie</h2>
+      <p class="what" data-t="eWhat">Forward a suspicious message, and get a plain answer about whether it looks like a scam.</p>
+      <p class="status" data-t="eStatus">Early prototype, not yet tried with real users</p>
+      <h3 data-t="hPart">My part</h3>
+      <p data-t="ePart">In a cyber class I learned that most breaches come through the front door: someone clicks. I turned that into Eddie and directed the build with Claude Code. The long-term idea is an assistant inside large organizations that also reports to the security team. The prototype starts with families.</p>
+      <h3 data-t="eRules">Two rules it is built on</h3>
+      <ul>
+        <li data-t="e1">The AI can raise the risk level, but it can never cancel a warning from the fixed checks.</li>
+        <li data-t="e2">Eddie never says "safe". The most it says is "I found no signs of fraud".</li>
+      </ul>
+      <p class="note" data-t="eNote">273 automated tests pass. Its accuracy on real scams has not been measured yet, and that is the next step.</p>
+    </div>
+    <figure class="chat">
+      <div class="msg in"><p data-t="m1">Your parcel is waiting. To release it, pay 12.90 ILS today:</p><p dir="ltr"><u>havila-pay.example</u></p></div>
+      <div class="msg out"><p class="verdict" data-t="m2">This is probably a scam.</p><p data-t="m3">It poses as a delivery company and pushes you to act fast. Don't click the link or share any details.</p></div>
+      <figcaption data-t="chatCap">Example conversation, translated from Hebrew</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="gig-hunt" class="band">
+  <div class="top">
+    <h2>Gig-Hunt</h2>
+    <p class="what" data-t="gWhat">Short tasks from small businesses that give students verified experience.</p>
+    <p class="status" data-t="gStatus">Working version with demo data</p>
+  </div>
+  <div class="shots">
+    <figure><img src="img/gighunt-tasks.jpg" width="1022" height="820" loading="lazy" alt="Gig-Hunt task search, with an Excel inventory task and an apply button" data-alt="g1Alt"><figcaption data-t="g1">A student finds a task and applies</figcaption></figure>
+    <figure><img src="img/gighunt-record.jpg" width="1022" height="820" loading="lazy" alt="Gig-Hunt portfolio page with one verified task, five stars and written feedback" data-alt="g2Alt"><figcaption data-t="g2">The business reviews it, and it becomes a verified record</figcaption></figure>
+  </div>
+  <div class="cols">
+    <div>
+      <h3 data-t="hPart">My part</h3>
+      <p data-t="gPart">Built together with Yonatan Azut. We wrote the requirements, directed Claude Code, and tested the full path from applying to the finished record.</p>
+    </div>
+    <div>
+      <h3 data-t="gDecT">A decision we made</h3>
+      <p data-t="gDec">The AI suggested that students and businesses swap email addresses. We rejected that and asked for a chat inside the product, with file attachments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="safeil" class="band pale">
+  <div class="split">
+    <div>
+      <h2>SafeIL</h2>
+      <p class="what" data-t="sWhat">A safety and support system for Israelis traveling abroad.</p>
+      <p class="status" data-t="sStatus">Concept and first version (MVP)</p>
+      <h3 data-t="hPart">My part</h3>
+      <p data-t="sPart">Designed together with Yonatan Azut. We defined the four parts of the system, planned it with Gemini, and built the MVP in Base44.</p>
+    </div>
+    <ul class="parts">
+      <li><strong data-t="s1">Distress button</strong><span data-t="s1d">connected to local rescue services</span></li>
+      <li><strong data-t="s2">Smart navigation</strong><span data-t="s2d">that routes around friction zones</span></li>
+      <li><strong data-t="s3">Information hub</strong><span data-t="s3d">for embassies and insurance</span></li>
+      <li><strong data-t="s4">Community network</strong><span data-t="s4d">of travelers who help each other</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer id="about" class="band teal">
+  <h2 data-t="aTitle">Before tech, I ran kitchens</h2>
+  <p class="what" data-t="aText">Suppliers, stock, budgets and a team under pressure. Today I study, teach and build.</p>
+  <dl>
+    <div><dt data-t="a1">Studies</dt><dd data-t="a1d">B.A. in Business Administration, Information Systems. GPA 94, Excellence Program</dd></div>
+    <div><dt data-t="a2">In progress</dt><dd data-t="a2d">Enterprise AI Implementer and Data Analyst certificates, as part of the degree</dd></div>
+    <div><dt data-t="a3">Teaching</dt><dd data-t="a3d">Computer skills, math and English at the college's pre-academic program</dd></div>
+    <div><dt data-t="a4">Languages</dt><dd data-t="a4d">Hebrew (native), English (fluent)</dd></div>
+  </dl>
+  <p class="cta" data-t="cta">Available 2 to 3 days a week for a student role.</p>
+  <p class="acts"><a class="btn" href="https://www.linkedin.com/in/zivzohar" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/zivzohar</a><a class="plain" href="mailto:zivzo1906@gmail.com" dir="ltr">zivzo1906@gmail.com</a></p>
+  <p class="small" data-t="priv">This site uses no cookies and collects no data.</p>
+</footer>
+<script src="js/text.he.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
