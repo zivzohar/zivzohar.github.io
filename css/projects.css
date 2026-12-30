@@ -1,0 +1,30 @@
+.status{display:inline-block;margin-top:16px;padding:4px 12px;border:2px solid currentColor;border-radius:99px;font-size:15px;font-weight:600}
+.cols,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);margin-top:32px}
+.split{margin-top:0;align-items:center}
+.split h3{margin-top:24px}
+section ul{padding-inline-start:20px}
+li+li{margin-top:6px}
+.note{margin-top:22px}
+.finding{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);background:var(--pale);border-radius:14px;padding:clamp(20px,3vw,36px);margin-top:36px}
+.finding figcaption{font-size:17px}
+.finding h3{font-size:24px;line-height:1.2}
+.bars>p{font-weight:600;margin-bottom:10px;font-size:15px}
+.bar{display:grid;grid-template-columns:88px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:15px;line-height:1.75}
+.bar i{display:block;height:14px;background:#fff;border-radius:3px;overflow:hidden}
+.bar b{display:block;height:100%;background:#d8560a}
+.bar.hot{font-weight:700}
+.chat{display:grid;gap:14px;color:var(--ink)}
+.msg{padding:20px 24px;border-radius:20px;font-size:clamp(18px,1.9vw,21px);line-height:1.4}
+.in{background:#dbe4fa;margin-inline-end:12%;border-start-start-radius:4px}
+.out{background:#fff;margin-inline-start:12%;border-end-end-radius:4px}
+.in p[dir]{text-align:start}
+.verdict{font:700 clamp(22px,2.6vw,30px)/1.2 Rubik,Arial,sans-serif;color:#c3241b;margin-bottom:8px}
+.chat figcaption{color:#fff}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.shots img{border:1px solid #c5d6d8;border-radius:12px}
+.shots figcaption{margin-top:10px}
+.parts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.parts li{margin:0;background:#fff;border-radius:14px;padding:22px}
+.parts li:first-child{background:var(--orange);color:#26130a}
+.parts strong{display:block;font:600 20px/1.2 Rubik,Arial,sans-serif;margin-bottom:6px}
+@media(max-width:700px){.cols,.split,.finding,.shots{grid-template-columns:minmax(0,1fr)}.parts li{padding:16px}.parts strong{font-size:18px}}

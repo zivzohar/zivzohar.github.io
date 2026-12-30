@@ -1,0 +1,18 @@
+/* One section per landscape page: this is the source of the PDF version. */
+@page{size:1280px 800px;margin:0}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav,.skip,.small{display:none!important}
+.band{height:800px;padding:44px 64px!important;break-after:page;break-inside:avoid;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+footer.band{break-after:auto}
+.heroGrid{padding:0;grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important}
+h1{font-size:80px}.lead{font-size:27px}
+dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.heroShot{box-shadow:0 0 0 8px #043e45}
+body{font-size:19px}
+h3{font-size:21px}
+.finding figcaption{font-size:18px}.status,.bar,.bars>p,.note,figcaption{font-size:16px}
+h2{font-size:54px}.what{margin-top:8px;font-size:26px;max-width:none}.top{position:relative}
+.status{margin-top:10px;align-self:flex-start}
+.cols{margin-top:20px}.finding{margin-top:22px;padding:22px 28px}.note{margin-top:12px}
+.shots{margin-top:18px}.shots img{height:300px;width:100%;object-fit:cover;object-position:top}
+.split h3{margin-top:18px}
